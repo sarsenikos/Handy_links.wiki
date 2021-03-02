@@ -4,6 +4,7 @@
 
 https://agilescientific.com/
 
+
 https://softwareunderground.org/
 
 https://www.fatiando.org/
@@ -11,9 +12,13 @@ https://www.fatiando.org/
 ## Links by category 
 
 ### Gridding and mapping
+***
 
 ### Geophysics - Seismic
+***
+https://agilescientific.com/bruges
 
+https://github.com/agile-geoscience/bruges
 ### Petrophysics - Wells
 
 
