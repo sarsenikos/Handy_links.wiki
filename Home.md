@@ -26,4 +26,6 @@ https://github.com/agile-geoscience/bruges
 
 https://github.com/agile-geoscience/striplog
 
+## Geothermal
 
+https://hackmd.io/tm9mh-IOSYynKC1uik8zGA
