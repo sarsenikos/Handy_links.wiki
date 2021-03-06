@@ -12,8 +12,12 @@ https://www.fatiando.org/
 
 ## Links by category 
 
-### Gridding and mapping
+### Gridding, mapping and geomodeling
 ***
+
+https://github.com/cgre-aachen/gempy
+
+https://github.com/fatiando/verde
 
 ### Geophysics - Seismic
 ***
