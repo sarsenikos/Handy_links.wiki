@@ -10,12 +10,16 @@ https://softwareunderground.org/
 
 https://www.fatiando.org/
 
+http://andymcdonald.scot/
+
 ## Links by category 
 
 ### Gridding, mapping and geomodeling
 ***
 
 https://github.com/cgre-aachen/gempy
+
+https://github.com/cgre-aachen/gemgis
 
 https://github.com/fatiando/verde
 
