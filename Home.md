@@ -16,6 +16,7 @@ http://andymcdonald.scot/
 
 ### Gridding, mapping and geomodeling
 ***
+https://pypi.org/project/zmapio/
 
 https://github.com/cgre-aachen/gempy
 
